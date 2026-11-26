@@ -1,0 +1,64 @@
+
+> platform-payments-quest@12.4.0 test
+> tsx sim/regression-v12.2.ts && tsx sim/regression-v12.4.ts && tsx sim/renewal-gating-check.ts && tsx sim/conversion-gating-check.ts
+
+✓ all three discovery workshops end in real matching rounds
+✓ readiness assessments remain ranking interactions
+✓ matching UI withholds answer owners until the submitted slate is locked
+✓ every owner match is grounded in visible executive statements without an OrderOS pre-work answer key
+✓ partial mini-game records a privacy-safe achieved tier for the generic ladder
+✓ zero-success mini-game earns no topic and reveals no hypothetical topic
+✓ mini-game Roads Not Taken renders all four generic tiers, highlights achieved, and preserves privacy
+✓ dice purpose is visible before a manual roll and result transition
+✓ results have no advance timer and Continue is guarded to one call
+✓ preceding discovery asks do not duplicate workshop measurements
+✓ FitStack dispute discovery is one focused ask with plausible alternatives
+✓ four-round helper prose, reveal maxima, and FitStack retreat gating stay consistent
+✓ OrderOS Scale Crucible acknowledges and scales every Fraud Dragon path
+✓ RentFlow wording and 180 bps benchmark are consistent
+✓ RentFlow Grand Renewal buy-rate branches and prerequisites remain factual
+✓ readable typography, responsive score/header layout, accessible status colors, neutral starts, additive scoring, and five ranks are preserved
+
+V12.2 regression suite passed: 16 checks.
+✓ all seven risky launch routes mark actual unproven launches and create permanent history
+✓ authored successful/assessed routes keep dice semantics and only actual premature transitions create history
+✓ permanent premature-launch score cap uses subtotal, adjustment, final total, and rank without raising low scores
+✓ history survives segmented recovery, split, and full reversion
+✓ FitStack split recovery suppresses repeat Wyrm and renews both books without whole-book buy renewal
+✓ First Harvest remediation resolves the recovery predicate without claiming readiness and distinguishes split back book
+✓ RentFlow Cost of Power is model-aware with a truthful fallback and split back-book copy
+✓ RentFlow recovered paths reach Cost of Power through real nextActiveIdx progression while unresolved buy rate skips it
+✓ RentFlow split renewal continues both books and excludes ordinary whole-book buy rate
+✓ Adyen comparison and concession name the current model without undocumented migration
+✓ OrderOS renewals require earned IC++, preserve Imperial prerequisites, and hide buy-rate choices on IC++
+✓ OrderOS raid receipts name only the pricing model actually earned
+✓ FitStack live-buy-rate Rival choices 0 and 3 retain each other as decision-time Roads Not Taken alternatives
+✓ counterfactuals are filtered against decision-time prerequisites across all affected campaigns
+✓ historical readiness no longer boosts a reverted rev-share renewal
+✓ split pricing display helper labels both books while inherited and reverted models retain stage labels
+✓ all current-state pricing display surfaces use the split-aware helper while the initial briefing stays stage-based
+✓ end screen visibly explains subtotal, zero-or-negative cap adjustment, and final total
+
+V12.4 regression suite passed: 18 checks.
+PASS fitness: rev share
+PASS fitness: optimized rev share
+PASS fitness: qualified buy rate
+PASS fitness: premature buy rate
+PASS fitness: segmented buy rate
+PASS fitness: existing split
+PASS fitness: reverted rev share with historical flags
+PASS property: rev share
+PASS property: optimized rev share
+PASS property: qualified buy rate
+PASS property: premature buy rate
+PASS property: segmented buy rate
+PASS property: existing split
+PASS property: reverted rev share with historical flags
+PASS 14 renewal-state cases; OrderOS has no rev-share renewal. These are gating fixtures, not browser playthroughs.
+PASS Conversion Forge gating and debrief: rev share
+PASS Conversion Forge gating and debrief: on_buyrate
+PASS Conversion Forge gating and debrief: on_buyrate, premature_buyrate
+PASS Conversion Forge gating and debrief: on_buyrate, buy_rate_ready
+PASS Conversion Forge gating and debrief: on_buyrate, split_model
+PASS Conversion Forge gating and debrief: premature_buyrate, buy_rate_ready
+PASS 6 Conversion Forge state fixtures; both other choices and successful/failed outcomes checked. Not browser playthroughs.

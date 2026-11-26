@@ -1,0 +1,6 @@
+
+> platform-payments-quest@12.4.0 sweep
+> tsx sim/sweep.ts
+
+campaign+constants clean
+jsx text clean

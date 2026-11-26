@@ -1,0 +1,120 @@
+
+> platform-payments-quest@12.4.0 paths
+> tsx sim/paths.ts
+
+
+WL-early fail -> retreat
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#1[012] st1 > f_technical#0[012] st1 > f_collapse#0[012] st1 > f_conversion#0[012] st1 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,whitelabel_early,retreated_whitelabel,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+WL-early fail -> rebuild ok
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#1[012] st1 > f_technical#0[012] st1 > f_collapse#1[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,whitelabel_early,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+WL-early success
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#1[012] st1.5 > f_technical#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,whitelabel_early,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+gateway -> stay
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#2[012] st0 > f_technical#0[012] st0 > f_convert#1[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,facilitate_only,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+gateway -> buyrate -> revert
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#2[012] st0 > f_technical#0[012] st0 > f_convert#2[012] st2 > f_margin_crisis#1[0123] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,facilitate_only,premature_buyrate,premature_buyrate_history,reverted_from_buyrate,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+WL skip to buyrate -> optimize -> hold -> renewal BR
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#2[012] st2 > f_conversion#0[0_2] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#4[012_4] st2.5 > f_risk#0[0123] st2.5 > f_obj4#0[012] st2.5 > f_rival#3[0__3] st2.5 > f_renewal_prep#0[012] st2.5 > f_renewal#1[_12_4] st2.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,on_buyrate,premature_buyrate,skipped_optimization,premature_buyrate_history,conversion_win,attach_win,buyrate_optimized,fraud_plus,obj4_bundle,defended,value_case stage=2.5 mistakes=1
+
+crucible greenlight ready -> renewal BR
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#4[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,on_buyrate,buy_rate_ready,attach_win,buyrate_optimized,fraud_plus,obj4_bundle,value_case stage=2 mistakes=0
+
+hold at crucible -> harvest push buyrate -> rival (expect [01_3])
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#2[012] st1.5 > f_msap#0[012] st1.5 > f_attach_campaign#0[012] st1.5 > f_harvest#3[0123_] st2 > f_risk#0[0123] st2 > f_reckoning#0[0123] st2.5 > f_obj4#0[012] st2.5 > f_rival#0[0__3] st2.5 > f_renewal_prep#0[012] st2.5 > f_renewal#1[_12_4] st2.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,attach_win,on_buyrate,premature_buyrate,premature_buyrate_history,fraud_plus,obj4_bundle,value_case stage=2.5 mistakes=1
+
+hold -> rival competitive buyrate
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#2[012] st1.5 > f_msap#0[012] st1.5 > f_attach_campaign#0[012] st1.5 > f_harvest#0[0123_] st1.5 > f_risk#0[0123] st1.5 > f_obj4#0[012] st1.5 > f_rival#2[012_] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,attach_win,product_attach_right,fraud_plus,obj4_bundle,on_buyrate,premature_buyrate,competitive_buyrate,premature_buyrate_history,value_case stage=2 mistakes=1
+
+RF premature -> revert -> crucible
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#2[012] st2 > p_technical#0[012] st2 > p_margin_crisis#1[0123] st1.5 > p_crucible#1[012] st1.5 > p_cost#1[_12] st1.5 > p_expansion#0[012] st1.5 > p_msap#0[012] st1.5 > p_uprising#0[012] st1.5 > p_rentroll#0[012] st1.5 > p_obj4#0[012] st1.5 > p_adyen#0[0123] st1.5 > p_renewal#1[_123_] st1.5
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,premature_buyrate,premature_buyrate_history,reverted_from_buyrate,buy_rate_assessed,ach_priced,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=1.5 mistakes=1
+
+RF premature -> segmented -> renewal BR (not ready)
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#2[012] st2 > p_technical#0[012] st2 > p_margin_crisis#0[0123] st2.5 > p_cost#0[0_2] st2.5 > p_expansion#0[012] st2.5 > p_msap#0[012] st2.5 > p_uprising#0[012] st2.5 > p_rentroll#0[012] st2.5 > p_obj4#0[012] st2.5 > p_adyen#0[0123] st2.5 > p_renewal#0[0_2_4] st2.5
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,on_buyrate,premature_buyrate,premature_buyrate_history,ach_priced,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=2.5 mistakes=1
+
+RF churn playbook
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#0[012] st1.5 > p_technical#0[012] st1.5 > p_crucible#0[012] st2 > p_expansion#0[012] st2 > p_msap#0[012] st2 > p_uprising#0[012] st2 > p_rentroll#0[012] st2 > p_obj4#0[012] st2 > p_adyen#0[0123] st2 > p_renewal#0[0_2_4] st2
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,held_wisely,on_buyrate,premature_buyrate,premature_buyrate_history,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=2 mistakes=0
+
+RF review-only, foreign shores LPM, optimize split
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#0[012] st1.5 > p_technical#0[012] st1.5 > p_crucible#0[012] st2 > p_expansion#0[012] st2 > p_msap#0[012] st2 > p_uprising#1[012] st2 > p_rentroll#0[012] st2 > p_obj4#0[012] st2 > p_adyen#0[0123] st2 > p_renewal#0[0_2_4] st2
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,held_wisely,on_buyrate,premature_buyrate,premature_buyrate_history,expansion_win,product_attach_right,rentroll_win,obj4_bundle,defended stage=2 mistakes=1
+
+RF premature -> split model -> renewal split
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#2[012] st2 > p_technical#0[012] st2 > p_margin_crisis#3[0123] st2 > p_cost#0[0_2] st2.5 > p_expansion#0[012] st2.5 > p_msap#0[012] st2.5 > p_uprising#0[012] st2.5 > p_rentroll#0[012] st2.5 > p_obj4#0[012] st2.5 > p_adyen#0[0123] st2.5 > p_renewal#4[__2_4] st2.5
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,on_buyrate,premature_buyrate,premature_buyrate_history,split_model,ach_priced,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=2.5 mistakes=1
+
+RF readiness minigame (no roadmap) -> not ready
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#0[012] st1.5 > p_technical#0[012] st1.5 > p_crucible#1[012] st1.5 > p_cost#1[_12] st1.5 > p_expansion#0[012] st1.5 > p_msap#0[012] st1.5 > p_uprising#0[012] st1.5 > p_rentroll#0[012] st1.5 > p_obj4#0[012] st1.5 > p_adyen#0[0123] st1.5 > p_renewal#1[_123_] st1.5
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,held_wisely,buy_rate_assessed,ach_priced,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=1.5 mistakes=0
+
+RF readiness minigame ready? -> renewal split on healthy
+  p_scout#0[012] st1.5 > p_ledger#0[012] st1.5 > p_council#0[012] st1.5 > p_crossroads#1[012] st1.5 > p_technical#0[012] st1.5 > p_crucible#1[012] st2 > p_cost#0[0_2] st2.5 > p_expansion#0[012] st2.5 > p_msap#0[012] st2.5 > p_uprising#0[012] st2.5 > p_rentroll#0[012] st2.5 > p_obj4#0[012] st2.5 > p_adyen#0[0123] st2.5 > p_renewal#4[0_2_4] st2.5
+  flags=disc_economics,disc_attach,disc_competition,disc_risk,disc_exec,disc_obj4,readiness_roadmap,on_buyrate,buy_rate_ready,ach_priced,expansion_win,churn_contained,product_attach_right,rentroll_win,obj4_bundle,defended stage=2.5 mistakes=1
+
+FS readiness minigame ready -> BR renewal
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#1[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=0
+
+FS readiness minigame not ready (no conversion win) -> RS2 renewal
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#1[012] st1.5 > f_msap#0[012] st1.5 > f_attach_campaign#0[012] st1.5 > f_harvest#0[0123_] st1.5 > f_risk#0[0123] st1.5 > f_obj4#0[012] st1.5 > f_rival#0[012_] st1.5 > f_renewal_prep#0[012] st1.5 > f_renewal#0[0_23_] st1.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,buy_rate_assessed,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=1.5 mistakes=0
+
+FS readiness minigame fail
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#1[012] st1.5 > f_msap#0[012] st1.5 > f_attach_campaign#0[012] st1.5 > f_harvest#0[0123_] st1.5 > f_risk#0[0123] st1.5 > f_obj4#0[012] st1.5 > f_rival#0[012_] st1.5 > f_renewal_prep#0[012] st1.5 > f_renewal#0[0_23_] st1.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=1.5 mistakes=0
+
+FS crucible fail -> wyrm margin lens -> renewal BR
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_reckoning#0[0123] st2.5 > f_obj4#0[012] st2.5 > f_rival#0[0__3] st2.5 > f_renewal_prep#0[012] st2.5 > f_renewal#1[_12_4] st2.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,on_buyrate,premature_buyrate,premature_buyrate_history,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2.5 mistakes=1
+
+FS crucible fail -> wyrm split -> renewal split
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_reckoning#1[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#4[__2_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,on_buyrate,premature_buyrate,premature_buyrate_history,attach_win,product_attach_right,fraud_plus,split_model,obj4_bundle,value_case stage=2 mistakes=1
+
+FS crucible fail -> wyrm full retreat -> RS2 renewal
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_reckoning#2[0123] st1.5 > f_obj4#0[012] st1.5 > f_rival#0[012_] st1.5 > f_renewal_prep#0[012] st1.5 > f_renewal#0[0_23_] st1.5
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,premature_buyrate,premature_buyrate_history,attach_win,product_attach_right,fraud_plus,reverted_from_buyrate,obj4_bundle,value_case stage=1.5 mistakes=1
+
+FS late push -> feed wyrm -> renewal split
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#2[012] st1.5 > f_msap#0[012] st1.5 > f_attach_campaign#0[012] st1.5 > f_harvest#3[0123_] st2 > f_risk#0[0123] st2 > f_reckoning#3[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#4[_12_4] st2
+  flags=disc_economics,disc_exec,disc_attach,disc_risk,disc_competition,conversion_win,attach_win,on_buyrate,premature_buyrate,premature_buyrate_history,fraud_plus,obj4_bundle,value_case,split_model stage=2 mistakes=2
+
+FS discovery minigame fail
+  f_scout#0[012] st0 > f_attach_q#0[012] st0 > f_council#0[012] st0 > f_decree#0[012] st1 > f_technical#0[012] st1 > f_whitelabel#0[012] st1.5 > f_conversion#0[012] st1.5 > f_crucible#0[012] st2 > f_stabilize#0[012] st2 > f_msap#0[012] st2 > f_attach_campaign#0[012] st2 > f_harvest#0[012_4] st2 > f_risk#0[0123] st2 > f_obj4#0[012] st2 > f_rival#0[0__3] st2 > f_renewal_prep#0[012] st2 > f_renewal#1[_1__4] st2
+  flags=disc_economics,disc_exec,conversion_win,on_buyrate,buy_rate_ready,attach_win,product_attach_right,fraud_plus,obj4_bundle,value_case stage=2 mistakes=1
+
+OS front door
+  r_scout#0[012] st2 > r_audit#0[0123] st2 > r_council#0[012] st2 > r_burden#0[0123] st2.5 > r_technical#0[012] st2.5 > r_frontdoor#0[012] st2.5 > r_tam_recruit#0[0123] st2.5 > r_enterprise#0[012] st3 > r_msap#0[012] st3 > r_fraud#0[0123] st3 > r_omni#0[012] st3 > r_champion#0[012] st3 > r_scale#2[__2_45] st3 > r_obj4#0[012] st3 > r_raid#0[012] st3 > r_renewal#0[0_2_] st3
+  flags=disc_economics,disc_risk,disc_attach,disc_obj4,disc_exec,disc_competition,pricing_tool,terminal_frontdoor,terminal_attach,on_icpp,fraud_plus,omni_win,dedicated_ops_team,scaled_risk_model,obj4_bundle,defended stage=3 mistakes=0
+
+OS Radar Plus -> governed risk pod scale
+  r_scout#0[012] st2 > r_audit#0[0123] st2 > r_council#0[012] st2 > r_burden#0[0123] st2.5 > r_technical#0[012] st2.5 > r_frontdoor#0[012] st2.5 > r_tam_recruit#0[0123] st2.5 > r_enterprise#0[012] st3 > r_msap#0[012] st3 > r_fraud#0[0123] st3 > r_omni#0[012] st3 > r_champion#0[012] st3 > r_scale#2[__2_45] st3 > r_obj4#0[012] st3 > r_raid#0[012] st3 > r_renewal#0[0_2_] st3
+  flags=disc_economics,disc_risk,disc_attach,disc_obj4,disc_exec,disc_competition,pricing_tool,terminal_frontdoor,terminal_attach,on_icpp,fraud_plus,omni_win,dedicated_ops_team,scaled_risk_model,obj4_bundle,defended stage=3 mistakes=0
+
+OS Radar Pro -> specialist team scale
+  r_scout#0[012] st2 > r_audit#0[0123] st2 > r_council#0[012] st2 > r_burden#0[0123] st2.5 > r_technical#0[012] st2.5 > r_frontdoor#0[012] st2.5 > r_tam_recruit#0[0123] st2.5 > r_enterprise#0[012] st3 > r_msap#0[012] st3 > r_fraud#1[0123] st3 > r_omni#0[012] st3 > r_champion#0[012] st3 > r_scale#1[_1__45] st3 > r_obj4#0[012] st3 > r_raid#0[012] st3 > r_renewal#0[0_2_] st3
+  flags=disc_economics,disc_risk,disc_attach,disc_obj4,disc_exec,disc_competition,pricing_tool,terminal_frontdoor,terminal_attach,on_icpp,radar_pro,omni_win,dedicated_ops_team,scaled_risk_model,obj4_bundle,defended stage=3 mistakes=0
+
+OS Managed Risk -> platform rollout scale
+  r_scout#0[012] st2 > r_audit#0[0123] st2 > r_council#0[012] st2 > r_burden#0[0123] st2.5 > r_technical#0[012] st2.5 > r_frontdoor#0[012] st2.5 > r_tam_recruit#0[0123] st2.5 > r_enterprise#0[012] st3 > r_msap#0[012] st3 > r_fraud#2[0123] st3 > r_omni#0[012] st3 > r_champion#0[012] st3 > r_scale#0[0___45] st3 > r_obj4#0[012] st3 > r_raid#0[012] st3 > r_renewal#0[0_2_] st3
+  flags=disc_economics,disc_risk,disc_attach,disc_obj4,disc_exec,disc_competition,pricing_tool,terminal_frontdoor,terminal_attach,on_icpp,managed_risk,omni_win,scaled_risk_model,obj4_bundle,defended stage=3 mistakes=0
+
+OS internal tooling -> funded risk ops scale
+  r_scout#0[012] st2 > r_audit#0[0123] st2 > r_council#0[012] st2 > r_burden#0[0123] st2.5 > r_technical#0[012] st2.5 > r_frontdoor#0[012] st2.5 > r_tam_recruit#0[0123] st2.5 > r_enterprise#0[012] st3 > r_msap#0[012] st3 > r_fraud#3[0123] st3 > r_omni#0[012] st3 > r_champion#0[012] st3 > r_scale#3[___345] st3 > r_obj4#0[012] st3 > r_raid#0[012] st3 > r_renewal#0[0_2_] st3
+  flags=disc_economics,disc_risk,disc_attach,disc_obj4,disc_exec,disc_competition,pricing_tool,terminal_frontdoor,terminal_attach,on_icpp,fraud_internal,omni_win,dedicated_ops_team,scaled_risk_model,obj4_bundle,defended stage=3 mistakes=1
